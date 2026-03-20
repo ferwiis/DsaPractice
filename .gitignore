@@ -1,0 +1,123 @@
+# =========================
+# Build output
+# =========================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# =========================
+# .NET / C#
+# =========================
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Mono / Xamarin
+mono_crash.*
+
+# Generated files
+*.g.cs
+*.g.i.cs
+*.designer.cs
+*.generated.cs
+
+# Test / coverage
+TestResults/
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Local package cache / restore artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# IIS Express
+/.idea/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# =========================
+# Rider / JetBrains
+# =========================
+.idea/
+*.sln.iml
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.tmp
+*.temp
+*.cache
+
+# =========================
+# Local environment / secrets
+# =========================
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+
+# =========================
+# Publish output
+# =========================
+publish/
+out/
+
+# =========================
+# Optional: generated docs / reports
+# Uncomment if needed
+# =========================
+# reports/
+# artifacts/
